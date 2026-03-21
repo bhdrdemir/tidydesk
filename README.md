@@ -1,4 +1,4 @@
-# tidydesk
+# tidydesk 1.0.1
 
 **tidydesk** cleans up your Desktop (or any folder) in seconds. It scans, shows you exactly what will move and where, and only acts after you confirm. One click to undo if you change your mind.
 
